@@ -92,7 +92,7 @@ function tryPlay(){
   if(p!==undefined){p.then(()=>{bgmStarted=true;}).catch(()=>{});}
 }
 ['click','touchstart','keydown','scroll'].forEach(e=>document.addEventListener(e,tryPlay,{once:true}));
-setTimeout(tryPlay,800);</script>
+setTimeout(tryPlay,800);
 /* ===== 星空 ===== */
 const sc=document.getElementById('stars'),sx=sc.getContext('2d');
 let stars=[];
